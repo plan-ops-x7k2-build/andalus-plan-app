@@ -1,0 +1,20 @@
+name: AndalusPlan
+options:
+  bundleIdPrefix: com.planops.andalus
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  AndalusPlan:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.planops.andalus.app
+        PRODUCT_NAME: AndalusPlan
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: App/Info.plist
+        TARGETED_DEVICE_FAMILY: "1,2"
